@@ -915,6 +915,7 @@
   },
   "sm-quartz|Monti|Polished|3300,1650,20": {
     "id": "sm-60bf646e4a37",
+    "excludeFromPublicCatalog": true,
     "photo": "sm-monti.jpg",
     "reference": {
       "file": "ALTACO_SM_Quartz_Kyiv_Stock_2026.pdf",

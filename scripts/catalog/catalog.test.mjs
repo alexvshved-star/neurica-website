@@ -67,3 +67,13 @@ test('Silk naming survives stock import without changing source keys or IDs',()=
   assert.equal(p.name,expected);assert.equal(p.id,record.id);
  }
 });
+
+test('Monti stays out of the public snapshot after stock reimport',()=>{
+ const manifest=JSON.parse(fs.readFileSync(new URL('../../src/catalog/manifest.json',import.meta.url)));
+ const monti=makeRow('Monti','Polished',1650);
+ monti[6]=3300;
+ const control=makeRow('Example');
+ const imported=normalizeStock([['НАЯВНІСТЬ | SM Quartz'],headers,monti,control],{...manifest,...manifestFor(control)},snapshot.importedAt);
+ assert.deepEqual(imported.products.map(p=>p.id),[record.id]);
+ assert.ok(snapshot.products.every(p=>p.id!=='sm-60bf646e4a37'));
+});
