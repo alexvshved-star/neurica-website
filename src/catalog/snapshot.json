@@ -1957,31 +1957,6 @@
       "color": "black"
     },
     {
-      "id": "sm-60bf646e4a37",
-      "name": "Monti",
-      "family": "sm-quartz",
-      "kind": "slab",
-      "materialType": "quartz-agglomerate",
-      "manufacturer": "Santa Margherita",
-      "collection": null,
-      "code": "T5U1",
-      "finish": "Polished",
-      "finishPending": false,
-      "lengthMm": 3300,
-      "widthMm": 1650,
-      "thicknessMm": 20,
-      "inStock": true,
-      "priceM2Cents": 35813,
-      "priceSlabCents": 195000,
-      "pricePending": false,
-      "photo": "sm-monti.jpg",
-      "reference": {
-        "file": "ALTACO_SM_Quartz_Kyiv_Stock_2026.pdf",
-        "page": 7
-      },
-      "color": "white"
-    },
-    {
       "id": "sm-ec2178c995da",
       "name": "Trevi",
       "family": "sm-quartz",

@@ -42,6 +42,7 @@ export function normalizeStock(rows, manifest, importedAt, dataAsOf = null) {
     const dimensions = row.slice(6,9); const finish = row[5].trim();
     const m = manifest[variantKey(group,name,finish,dimensions)];
     if (!m) throw new Error(`Unmapped variant: ${name}; review manifest before importing`);
+    if (m.excludeFromPublicCatalog === true) continue;
     const cents = value => num(value) && value>0 ? Math.round(value*100) : null;
     const pending = m.pricePending === true || cents(row[16]) === null || cents(row[18]) === null;
     products.push({id:m.id,name:group==='sm-quartz' && finish.toLowerCase()==='silk' && !/\bsilk$/i.test(name.trim()) ? `${name.trim()} Silk` : name.trim(),family:group==='sm-quartz'?'sm-quartz':'natural',kind:name.includes('кусок')?'fragment':'slab',
