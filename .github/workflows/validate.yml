@@ -2,9 +2,9 @@ name: Validate build
 
 on:
   push:
-    branches: [main, claude/neurica-eonyx-relaunch-5e3glx]
+    branches: [main]
   pull_request:
-    branches: [main, claude/neurica-eonyx-relaunch-5e3glx]
+    branches: [main]
 
 jobs:
   build:
