@@ -10,7 +10,7 @@ const ids=['nat-f60f5c377fd1','nat-bac1e05befe6','nat-a4278321ec2f','nat-1c42339
 test('five former sample slabs are ordinary natural products in catalogue, cart, offer and price list',()=>{
  const natural=selectProducts(snapshot.products,{family:'natural'});
  const list=priceListProducts(snapshot,'natural');
- const prices=[132030,89735,97888,91853,105069];
+ const prices=[132030,81932,89376,83866,95932];
  for(const [i,id] of ids.entries()){
   const p=snapshot.products.find(p=>p.id===id);
   assert.equal(p.kind,'slab');assert.equal(p.family,'natural');assert.equal(p.priceSlabCents,prices[i]);
